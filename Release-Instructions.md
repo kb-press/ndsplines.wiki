@@ -6,7 +6,7 @@
 6. Merge the pull request
 7. Check out master and pull from origin
 8. Tag the commit (`git tag -a vX.Y.Z -m ndsplines-vX.Y.Z`)
-9. Push the tag (`git push origin --tags)
+9. Push the tag (`git push origin --tags`)
 10. Check [azure pipelines](https://dev.azure.com/kb-press/ndsplines/_build) again to make sure the tasks to build the wheel files are run and succeed
 11. Clean your `dist` folder (`rm -r dist/*`)
 11. Download the wheel artifacts from Azure Pipelines (Summary tab) to `dist/`
