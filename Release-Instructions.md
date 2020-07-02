@@ -4,11 +4,11 @@
 4. Commit the change and create a pull request
 5. Check [azure pipelines](https://dev.azure.com/kb-press/ndsplines/_build) to make sure the tests succeed
 6. Merge the pull request
-7. Check out master and pull from origin
-8. Tag the commit (`git tag -a vX.Y.Z -m ndsplines-X.Y.Z`)
-9. Push the tag (`git push origin --tags`)
+7. Check out master and pull from <remote>
+8. Tag the commit (e.g. `git tag -a vX.Y.Z -m ndsplines-X.Y.Z`)
+9. Push the tag: `git push <remote> --tags`
 10. Check [azure pipelines](https://dev.azure.com/kb-press/ndsplines/_build) again to make sure the tasks to build the wheel files are run and succeed
 11. Clean your `dist` folder (`rm -r dist/*`)
-11. Download the wheel artifacts from Azure Pipelines (Summary tab) to `dist/`
-12. Build the sdist package `python setup.py sdist`
-13. Upload the new release to PyPI `twine upload dist/*`
+12. Download the wheel artifacts from Azure Pipelines to `dist/`
+13. Upload the new release to PyPI: `twine upload dist/*`
+14. (optional) Create a GitHub release from the tag
