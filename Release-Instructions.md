@@ -5,4 +5,4 @@
 5. Check [GitHub Actions](https://github.com/kb-press/ndsplines/actions) to make sure the workflow finished successfully
 6. Merge the pull request
 7. Go to [Releases](https://github.com/kb-press/ndsplines/releases) and create a new release with a new tag `vX.Y.Z` and title `ndsplines vX.Y.Z`
-8. Wait for Actions to run again and check [PyPI](https://pypi.org/project/ndsplines/) to make sure the deployment worked (see [these instructions](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/) for how this was set up)
+8. Wait for Actions to run again and check [PyPI](https://pypi.org/project/ndsplines/) to make sure the deployment worked (see [these instructions](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/) for how this was set up). If this happens to fail for some reason, you can download the artifact from the tag Actions run and upload them manually with `twine`.
