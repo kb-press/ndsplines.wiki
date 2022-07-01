@@ -1,9 +1,10 @@
-1. Make sure everything you want in the release is merged into the master branch and both the test and wheel build workflows completed successfully
+1. Make sure everything you want in the release is merged into the master branch and both the test and wheel build workflows succeeded
 2. Bump the version number in `ndsplines/version.py` to the new version to release, `X.Y.Z`
 3. Commit the change and push<sup>[1]</sup>
 4. Go to [Releases](https://github.com/kb-press/ndsplines/releases) and create a new release with a new tag `vX.Y.Z` and title `ndsplines vX.Y.Z`
-5. Wait for [GitHub Actions](https://github.com/kb-press/ndsplines/actions) to run the tests and build wheels (takes a little while)
+5. Wait for [GitHub Actions](https://github.com/kb-press/ndsplines/actions) to run the wheel build workflow for the tag event (takes ~15 minutes)
 6. Check [PyPI](https://pypi.org/project/ndsplines/) to make sure the deployment worked<sup>[2]</sup>
+7. (Optional) Install/upgrade to the latest version from PyPI locally and run an example or two
 
 ----
 
